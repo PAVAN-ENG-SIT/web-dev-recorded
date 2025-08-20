@@ -1,0 +1,47 @@
+the css selectors are of 5 types
+
+1)ID selectors.
+2)class selectors.
+3)element selectors.
+4)star selectors.
+
+
+5)pseudo classes.
+
+
+css selectors are mainly 4 they are: 
+1)element (ex: form , h1 , table,a , p ),
+2)class, 
+3)id, 
+4)star selector.
+
+
+
+
+1. class
+Purpose: Used to apply styles (CSS) or behavior (JavaScript) to multiple elements.
+
+CSS Selector: Use a dot (.) before the class name.
+
+✅ Reusable across many elements.
+
+
+
+
+
+ 2. id
+Purpose: Uniquely identify a single element.
+
+CSS Selector: Use a hash (#) before the id name.
+
+⚠️ Must be unique per page (only one element should have a specific id).
+
+Often used to anchor links, target JavaScript, or define sections.
+
+
+
+ 3. name
+Purpose: Used mostly in form elements to reference their value during FORM SUBMISSION VIA JAVASCRIPT.
+❌ Not used in CSS.
+
+✅ Can be reused (multiple elements can have the same name).
