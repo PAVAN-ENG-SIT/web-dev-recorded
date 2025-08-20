@@ -1,0 +1,66 @@
+<!--
+for=""  -- -> this attribute will link 
+the   label   with the    input    tag
+ based on id="" attribute in input tag  
+-->
+
+<!--
+
+1.type =eg: text, password , email etc...
+
+2.Name = server side identifier of input & label
+
+3.ID =used to conncet input with label
+
+4.Value = 
+
+5.Placeholder =user-friendly text to say what to write.
+6.Required = makes sure the input is given compulsorily.
+
+7.Size  = size of the box  
+
+8.Maxlength = "no.of letters limit inside input".
+
+9.min & max =min length  of text and max length of text.
+
+10.Disabled =cant enter input & can the pop up doesnot works
+
+11.Readonly = just pops up but can't enter the input.
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>All Form Attributes</title>
+</head>
+<body>
+    <form>
+        <label for="username">Name: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input name=" username " type=" text "id=username  placeholder = " Enter name : " maxlength="30"  readonly >
+        <br><br>
+        <label for="password">password:</label>
+        <input  id="password" name="" value="enter the password" type="password" min="8" max="15" required>
+        
+<hr>
+ <input type="checkbox" value="c" id="C" >
+        <label for="C">C</label>
+       
+        <input type="checkbox" value="python" id="python" >
+        <label for="python">python</label>
+    
+    
+        <input type="button" value="cpp" id="cpp">
+        <label for="cpp"></label>
+
+        
+    <hr>    
+        <label for="comments" ></label>
+        <textarea id="comments" maxlength="100" placeholder="enter your commments...."  ></textarea> 
+
+    </form>
+
+
+</body>
+</html>
